@@ -8,6 +8,11 @@ It is highly recommended that you use the decorator pattern in these factories, 
 4. Decouple your API's controllers from your factories using the Abstract Factory pattern. This allows you to introduce new factories for your handlers without impacting your controllers.
 5. Lastly, when you use [Autofac](https://autofac.org) as your IoC provider, `T4T.CQRS.Autofac` can help you to wire up handlers and factories. We aim to create more providers in the future.
 
+## Sample
+
+The sample project incorporates all the features of the different packages and is a great place to discover the packages.
+It contains ample comments in code to explain features, design choices, ...
+
 ## Installation
 
 T4T.CQRS is available on [NuGet](https://www.nuget.org/profiles/Team4Talent):
