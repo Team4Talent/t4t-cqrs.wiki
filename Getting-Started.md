@@ -10,7 +10,7 @@ It is highly recommended that you use the decorator pattern in these factories, 
 
 ## Sample
 
-The sample project incorporates all the features of the different packages and is a great place to discover the packages.
+The [sample project](https://github.com/Team4Talent/t4t-cqrs/tree/main/samples) incorporates all the features of the different packages and is a great place to discover the packages.
 It contains ample comments in code to explain features, design choices, ...
 
 ## Installation
