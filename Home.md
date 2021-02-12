@@ -1,6 +1,6 @@
 Welcome to the t4t-cqrs wiki!
 
-# Description
+## Description
 
 T4T.CQRS contains SOLID infrastructure and fluent extensions to get started using the CQRS pattern in your applications.  
 The core package, `T4T.CQRS`, contains interfaces for QueryHandlers, CommandHandlers and factories as well as implementations for common concerns, e.g. logging, claims checking, etc.
