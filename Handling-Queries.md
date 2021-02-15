@@ -1,4 +1,4 @@
-Queries are simple POCOs, for example `GetTodoItemQuery`:
+Queries and their results are simple POCOs, for example `GetTodoItemQuery`:
 
 ```csharp
 public class GetTodoItemQuery
@@ -9,6 +9,12 @@ public class GetTodoItemQuery
   {
     TodoItemId = todoItemId;
   }
+}
+
+// All handlers, be it a QueryHandler or a CommandHandler, return an ExecutionResult
+public class GetTodoItemQueryResult : ExecutionResult
+{
+  public TodoItem TodoItem { get; set; }
 }
 ```
 
@@ -38,4 +44,10 @@ public class GetTodoItemQueryHandler : IQueryHandler<GetTodoItemQuery, GetTodoIt
       return Task.FromResult(result);
     }
 }
+```
+
+```csharp
+var query = new GetTodoItemQuery(2);
+var queryResult = await _getTodoItemQueryHandler.Handle(query):
+var todoItem = queryResult.TodoItem;
 ```
