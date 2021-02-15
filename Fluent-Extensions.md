@@ -70,3 +70,5 @@ public GetTodoItemQueryHandlerFactory : IQueryHandlerFactory
   }
 }
 ```
+
+The above factory ensures that the fetched TodoItem is always matched against your user id (e.g. make sure I can only fetch my own todo items), regardless of _how_ you fetch them (this is determined by the implementation of your baseQueryHandler).
