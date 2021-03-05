@@ -1,0 +1,3 @@
+See the [Flow Chart](https://lucid.app/lucidchart/5d30b74b-06ae-4075-99b1-bc7f17c4c0df/view?page=0_0#) on how T4T.CQRS resolves the ICommandHandler<T> of IQueryHandler<T> for your given T (which is a Command or a Query). This flow assumes you are using `T4T.CQRS.Autofac, however the basic interfaces are the same (these are defined in T4T.CQRS).
+
+Note that you can inject your own AbstractCommandHandlerFactory or AbstractQueryHandlerFactory to change the behavior of T4T.CQRS.Autofac (which is to search the Autofac container for a registered Factory for T or return a default CommandHandlerFactory if nothing is registered).
